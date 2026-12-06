@@ -101,8 +101,8 @@ footer {
 }
 
 .brand img {
-    width: 90px;
-    height: 90px;
+    width: 120px;
+    height: 120px;
     border-radius: 16px;
     object-fit: contain;
     filter: saturate(0.55);
